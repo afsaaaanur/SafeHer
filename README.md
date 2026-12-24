@@ -73,5 +73,3 @@ The database connection uses XAMPP defaults (`localhost`, user `root`, empty pas
 
 Change these credentials before any real deployment.
 
-## Author
-**Sayem Mahmud** · [GitHub](https://github.com/S-Ye-M) · [LinkedIn](https://linkedin.com/in/sayem-mahmud-228852298)
