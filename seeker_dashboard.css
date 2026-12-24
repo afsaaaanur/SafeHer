@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f5fc;
+    color: #32104a;
+}
+
+.navbar {
+    background: #32104a;
+    color: white;
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.dashboard-container {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+.dashboard-container h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.intro {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.request-section {
+    background: white;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(50, 16, 74, 0.08);
+}
+
+.request-section h2 {
+    margin-top: 0;
+    color: #713b91;
+    font-size: 21px;
+}
+
+.request-section p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    margin: 16px 0 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fcfaff;
+    font-family: Arial;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button,
+.requests-link a {
+    background: #713b91;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 19px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button {
+    margin-top: 16px;
+}
+
+button:hover,
+.requests-link a:hover {
+    background: #32104a;
+}
+
+.requests-link {
+    max-width: 680px;
+    margin: 18px auto 0;
+    padding: 18px 22px;
+    background: #eee5f5;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.requests-link h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.requests-link p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.requests-link a {
+    white-space: nowrap;
+}
+
+.success {
+    color: green;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .dashboard-container {
+        width: 92%;
+    }
+
+    .request-section {
+        padding: 22px 18px;
+    }
+
+    .requests-link {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
