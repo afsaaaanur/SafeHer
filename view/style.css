@@ -1,0 +1,92 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f8f5fc;
+}
+
+.navbar {
+    background-color: #32104a;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    color: #32104a;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #666;
+    font-size: 17px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 20px 40px;
+}
+
+.card {
+    background-color: white;
+    width: 230px;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+    color: #32104a;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #713b91;
+    color: white;
+    padding: 11px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #32104a;
+}
+
+.register {
+    text-align: center;
+    padding: 35px;
+}
+
+.register a {
+    color: #713b91;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #32104a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}

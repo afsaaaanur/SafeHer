@@ -1,0 +1,144 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f8f5fc;
+    color: #444;
+}
+
+.navbar {
+    background-color: #32104a;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    background-color: #713b91;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.container {
+    padding: 35px 40px;
+}
+
+h1, h2 {
+    color: #32104a;
+}
+
+h1 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.summary {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 190px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+    color: #713b91;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #32104a;
+}
+
+.filter-form {
+    margin: 20px 0;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-right: 8px;
+}
+
+button {
+    background-color: #713b91;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #32104a;
+}
+
+.reset-btn {
+    color: #713b91;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+th {
+    background-color: #32104a;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background-color: #faf8fc;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #713b91;
+    color: white;
+    padding: 11px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background-color: #32104a;
+}
