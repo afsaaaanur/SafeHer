@@ -1,6 +1,11 @@
 # SafeHer
 
 
+
+
+# SafeHer
+
+
 # SafeHer
 
 **Your Safety, Our Priority.** SafeHer is a role-based web application where people can request emergency support or legal guidance, and responders and legal advisors handle those requests.
